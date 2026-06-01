@@ -9,10 +9,10 @@
     <!-- Bootstrap Icons -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
     <style>
-        .navbar-tefa { background-color: #1e7e34; }
-        .hero-section { background: linear-gradient(135deg, #28a745, #1e7e34); color: white; padding: 60px 0; }
-        .btn-whatsapp { background-color: #25D366; color: white; border: none; }
-        .btn-whatsapp:hover { background-color: #20ba5a; color: white; }
+        .navbar-tefa { background-color: #1e387e; }
+        .hero-section { background: linear-gradient(135deg, #2861a7, #1e467e); color: white; padding: 60px 0; }
+        .btn-whatsapp { background-color: #4525d3; color: white; border: none; }
+        .btn-whatsapp:hover { background-color: #2028ba; color: white; }
         .card-product { border: none; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.07); transition: transform 0.2s; }
         .card-product:hover { transform: translateY(-5px); }
         .floating-cs { position: fixed; bottom: 25px; right: 25px; z-index: 999; }
